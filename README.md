@@ -1,42 +1,44 @@
-👋 Hi, I'm Ayodele Odugbile
-Welcome to my GitHub repository! I'm a Data Analyst, Web Developer, and Global Data Professional with a diverse skill set spanning data analytics, web development, and app creation. I specialize in transforming raw data into actionable insights and building innovative applications that solve real-world problems.
+# 👋 Hi, I'm Ayodele Odugbile
 
-🛠️ Expertise
+I'm a data and analytics professional working at the intersection of 
+**trustworthy AI, explainability, and financial decision systems.**
 
-Data Analysis & Visualization: Crafting dashboards and reports to simplify complex datasets for decision-makers.
+My research asks one question: *when should a human trust an AI system's 
+output, and how should that trust be earned rather than assumed?* This 
+started in industry — building and auditing data pipelines behind 
+high-stakes financial decisions — and now anchors my academic research 
+into explainable and trustworthy AI.
 
-Web Development: Proficient in HTML, CSS, JavaScript, Node.js, python and Dart, with experience in both frontend and backend development.
+## 📄 Research
 
-Database Management: Designing and optimizing databases using SQL and other relational database systems.
+- **Beyond Fidelity: Defeater-Sensitivity in the Epistemic Evaluation of 
+  Post-Hoc AI Explanations** — accepted at ICICPE 2026
+- Preprints on high-confidence errors in instruction-tuned language 
+  models, and on fraud-detection performance under class imbalance 
+  (SSRN)
+- Founder of **OpenFraudLabs**, an independent research initiative on 
+  trustworthy AI, explainability, and fraud analytics
 
-Credit & Risk Analysis: Experienced in managing collections, reducing non-performing loans, and driving financial performance.
+## 🛠️ What I work with
 
-App Development: Built a fully functional telemedicine application, showcasing my ability to integrate frontend, backend, and database systems seamlessly.
+- **Languages/Data:** Python, SQL
+- **ML:** scikit-learn, Pandas, NumPy, SHAP (explainability)
+- **BI/Analytics:** Power BI, Looker, Tableau
+- **Databases:** Redshift, PostgreSQL, MySQL
 
-🌟 Achievements
+## 💼 Day job
 
-Improved recovery rates by 30% and reduced non-performing loans by 40% within a year during my tenure at Sun King and AB Microfinance Bank.
+Senior Data & Analytics Engineer at Sun King (Greenlight Planet), 
+building auditable data systems for financial and operational 
+decision-making across African markets.
 
-Designed and implemented dashboards in Looker that harmonized operational data, driving efficiency and strategic insights.
+## 📈 Currently exploring
 
-Successfully developed a telemedicine app that bridges healthcare providers and patients, utilizing modern web technologies like Node.js and Dart.
+Calibration and reliability in language model outputs, and how 
+human-AI interaction design can preserve meaningful oversight in 
+high-stakes domains — finance, healthcare, and public policy.
 
-📈 Current Interests
+## 📫 Reach me
 
-Combining data analytics and web development to build innovative, data-driven applications.
-
-Exploring applications of AI in healthcare and transportation data analysis.
-
-Advancing my knowledge in remote sensing, machine learning, and fintech solutions.
-
-💼 Let’s Collaborate
-
-I'm open to collaborating on projects related to data analytics, web development, app development, or emerging fields like health informatics and AI-driven analytics. If you're working on something exciting, feel free to reach out!
-
-📫 Contact
-
-Email: drolalekan.ayodele@gmail.com
-
-LinkedIn: linkedin.com/in/ayodele-odugbile-939b97185
-
-Portfolio: GitHub - odugbile1993/Cousera-project
+- Email: drolalekan.ayodele@gmail.com
+- LinkedIn: [ayodele-odugbile-939b97185](https://linkedin.com/in/ayodele-odugbile-939b97185)
